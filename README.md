@@ -8,8 +8,6 @@ An interactive Power BI dashboard built to analyze mobile retail sales performan
 
 ![Mobile Sales Analytics Dashboard](dashboard.png)
 
-*(Tip: Upload your dashboard screenshot to the repository as `dashboard.png`—or update the filename above—so it renders directly here.)*
-
 ---
 
 ## Key Performance Indicators (KPIs)
