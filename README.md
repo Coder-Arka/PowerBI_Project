@@ -1,6 +1,6 @@
 # Mobile Sales Analytics Dashboard (Power BI)
 
-An interactive Power BI dashboard built to analyze mobile retail sales performance, customer purchasing behavior, product demand, and payment preferences using the `Day - 30 - Mobile Sales Data.xlsx` dataset.
+An interactive Power BI dashboard built to analyze mobile retail sales performance, customer purchasing behavior, product demand, and payment preferences using the `Mobile Sales Data.xlsx` dataset.
 
 ---
 
@@ -53,6 +53,6 @@ An interactive Power BI dashboard built to analyze mobile retail sales performan
 ```text
 PowerBI_Project/
 ├── Business_Requirements.md          # Project scope, KPIs, and analytical requirements
-├── Day - 30 - Mobile Sales Data.xlsx # Raw dataset used for analysis
+├── Mobile Sales Data.xlsx            # Raw dataset used for analysis
 ├── README.md                         # Project documentation and key findings
 └── dashboard.png                     # Power BI dashboard preview (optional)
